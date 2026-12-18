@@ -39,6 +39,8 @@ Universiti Brunei Darussalam
 <br>
 
 # <a name="research-interests"></a>Research Interests
+<img src="/images/CS_research_interest.jpg" width="50%">
+
 <ul>
 <li>Data Clustering, Unsupervised Learning, Machine Learning, Data Science</li>
 <li>Evolutionary Computation & Computational Intelligence</li>
@@ -48,8 +50,9 @@ Universiti Brunei Darussalam
 <br>
 
 # <a name="research-areas"></a>Applied Research Areas
+<img src="/images/applied_areas.jpg" width="50%">
 
- Daphne's research interests focus on data clustering, soft computing and evolutionary computation, with an emphasis on applying machine learning to real-world problems. In health and clinical informatics, she develops predictive models and diagnostic frameworks for cancer registries, chronic kidney disease, medical imaging, and global disease burden studies. In environmental monitoring and climate resilience, she uses remote sensing and other data collection methods to map peatland forests, detect invasive species, and forecast river water quality. Her applied research also extends to energy and geoscience—where she models geochemical rock properties, material optimization, and renewable wave energy—as well as smart mobility and human activity analytics.
+Daphne's research interests focus on data clustering, soft computing and evolutionary computation, with an emphasis on applying machine learning to real-world problems. In health and clinical informatics, she develops predictive models and diagnostic frameworks for cancer registries, chronic kidney disease, medical imaging, and global disease burden studies. In environmental monitoring and climate resilience, she uses remote sensing and other data collection methods to map peatland forests, detect invasive species, and forecast river water quality. Her applied research also extends to energy and geoscience—where she models geochemical rock properties, material optimization, and renewable wave energy—as well as smart mobility and human activity analytics.
 
 <br>
 
