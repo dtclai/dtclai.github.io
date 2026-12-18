@@ -102,7 +102,7 @@ Features and publications in popular media:
 * [**ASEAN Secretariat Official Announcement**](https://asean.org/celebrating-a-decade-of-innovation-announcing-winners-of-the-2024-ul-research-institutes-asean-u-s-science-prize-for-women/): Regional announcement celebrating the 10th anniversary of the ASEAN-U.S. Science Prize for Women and her contributions to climate adaptation.
 
 ### Video Features & Researcher Spotlights
-* [**ASEAN-U.S. Science Prize for Women Video Showcase — *"Choices for Families"***](https://www.youtube.com/watch?v=2K9zOyjB7B0): Short documentary profile discussing her path from breast cancer biomarker clustering to remote sensing, forest LiDAR inventories, and balancing academic research with motherhood.
+* [**ASEAN-U.S. Science Prize for Women Video Showcase**](https://www.youtube.com/watch?v=2K9zOyjB7B0): Short documentary profile discussing her path from breast cancer biomarker clustering to remote sensing, forest LiDAR inventories, and balancing academic research with motherhood.
 * [**HOSEI University Global Education Center Researcher Spotlight**](https://www.global.hosei.ac.jp/en/researchers/messages/daphne-teck-ching-lai/): Interview in the international researcher series discussing her ongoing cross-border collaborations in evolutionary computing, human activity recognition, and drone-based *Acacia* tree classification.
 
 
