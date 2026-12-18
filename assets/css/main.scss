@@ -42,24 +42,13 @@
     "vendor/magnific-popup/magnific-popup"
 ;
 
-.page__content p {
-  font-size: 14px !important; // Base size for mobile screens (< 768px)
-
-  @include breakpoint($medium) {
-    font-size: 15px !important; // Applies to screens 768px and wider
-  }
-
-  @include breakpoint($large) {
-    font-size: 16px !important; // Applies to screens 1024px and wider
-  }
-}
-
-/* Force smaller text across about.md and all content pages */
-.page__content p,
-.page__content li,
-.page__content dl,
-.archive p,
-.archive li {
+/* Targets every paragraph, list, and text block inside the main page area */
+#main .page__content,
+#main .page__content p,
+#main .page__content li,
+#main .archive,
+#main .archive p,
+#main .archive li {
   font-size: 14px !important;
 
   @include breakpoint($medium) {
