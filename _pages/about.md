@@ -15,7 +15,7 @@ Universiti Brunei Darussalam
 <br>
 
 # News
-======
+
 
 <ul>
 <!-- <li><span style="color: #FF0000"><b>[Call for papers]</b></span>: We are organising <a href="https://meiyi1986.github.io/cec2023-esco/">The Special Session on Evolutionary Scheduling and Combinatorial Optimisation</a> at <a href="https://2023.ieee-cec.org/">IEEE Congress on Evolutionary Computation 2023</a>. Submission due date: <span style="color: #FF0000"><b>13 Jan, 2023</b></span>.</li> -->
@@ -39,7 +39,6 @@ Universiti Brunei Darussalam
 <br>
 
 # <a name="research-interests"></a>Research Interests
-======
 <ul>
 <li>Data Clustering, Unsupervised Learning, Machine Learning, Data Science</li>
 <li>Evolutionary Computation & Computational Intelligence</li>
@@ -49,13 +48,12 @@ Universiti Brunei Darussalam
 <br>
 
 # <a name="research-areas"></a>Applied Research Areas
-======
+
  Daphne's research interests focus on data clustering, soft computing and evolutionary computation, with an emphasis on applying machine learning to real-world problems. In health and clinical informatics, she develops predictive models and diagnostic frameworks for cancer registries, chronic kidney disease, medical imaging, and global disease burden studies. In environmental monitoring and climate resilience, she uses remote sensing and other data collection methods to map peatland forests, detect invasive species, and forecast river water quality. Her applied research also extends to energy and geoscience—where she models geochemical rock properties, material optimization, and renewable wave energy—as well as smart mobility and human activity analytics.
 
 <br>
 
 # Biography
-======
 
 Daphne is a Senior Assistant Professor and Data Science Programme Leader at the School of Digital Science, Universiti Brunei Darussalam (UBD). Since beginning her teaching career in 2007, she has focused on making artificial intelligence and data analytics practical and accessible—introducing university-level Data Science and AI courses in Brunei, helping design new academic curricula, and volunteering evening and weekend sessions to teach foundational programming to adult learners.
 
@@ -68,7 +66,6 @@ Within UBD and the broader academic community, Daphne previously served two term
 <br>
 
 # Academic Qualifications
-======
 * PhD in Computer Science, University of Nottingham, 2014
 * MSc in Distributed Systems and Networks, University of Kent Canterbury, 2006
 * BSc in Computer Science, University of Strathclyde, 2004
@@ -76,7 +73,7 @@ Within UBD and the broader academic community, Daphne previously served two term
 <br>
 
 # Selected publications
-======
+
 1. F. J. Fischer, R. B. Morgan, T. Jackson, J. Chave, D. Coomes, *et al.*, "[A global atlas of 3D woody ecosystem structure](https://doi.org/10.1038/s41559-026-03218-8)," *Nature Ecology & Evolution*, vol. 10, no. 12, pp. 2282–2297, Dec. 2026, doi: 10.1038/s41559-026-03218-8.
 2. A. E. Schumacher, P. Zheng, R. M. Barber, *et al.* (GBD 2023 Demographics Collaborators), "[Global age-sex-specific all-cause mortality and life expectancy estimates for 204 countries and territories and 660 subnational locations, 1950–2023: a demographic analysis for the Global Burden of Disease Study 2023](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)01637-X/fulltext)," *The Lancet*, vol. 406, no. 10513, pp. 1731–1810, Oct. 2025, doi: 10.1016/S0140-6736(25)01637-X.
 3. Z. K. Lawal, H. Yassin, D. T. C. Lai, and A. Che Idris, "[Modeling the complex spatio-temporal dynamics of ocean wave parameters: A hybrid PINN-LSTM approach for accurate wave forecasting](https://doi.org/10.1016/j.measurement.2025.117383)," *Measurement*, vol. 252, Art. no. 117383, 2025, doi: 10.1016/j.measurement.2025.117383.
@@ -93,7 +90,6 @@ Within UBD and the broader academic community, Daphne previously served two term
 <br>
 
 # Conferences, Invited Talks & Presentations
-======
 
 ### International & Regional Science / Policy Forums
 * [**Science Foo Camp 2026** (Singapore, Nov. 2026)](https://digital-science.com): Invited participant and contributor at the prestigious invitation-only interdisciplinary "unconference" organized by Google, O'Reilly Media, and Digital Science, joining 200 global researchers and innovators.
@@ -116,7 +112,7 @@ Within UBD and the broader academic community, Daphne previously served two term
 <br>
 
 # Features and publications in popular media:
-======
+
 ### Books & Regional Science Magazines
 * [***Women of POWERS: 25 Minds that Spark Asia* (Penguin Random House SEA)**](https://www.penguin.sg/book/women-of-powers-minds-that-spark-asia/): Featured in the anthology edited by Paromita Banerjee, Rahul Singh, and Sierin Lim, highlighting her journey in STEM, data clustering, and applying AI to climate resilience in Brunei.
 * [***Asian Scientist Magazine* (Asian Scientist 100)**](https://www.asianscientist.com/scientist/daphne-teck-ching-lai/): Profiled in the Asian Scientist 100 list for applying data science and artificial intelligence to peatland forest monitoring, water quality analysis, and renewable energy solutions.
