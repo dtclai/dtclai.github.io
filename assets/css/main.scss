@@ -41,3 +41,14 @@
     "vendor/font-awesome/brands",
     "vendor/magnific-popup/magnific-popup"
 ;
+.page__content p {
+  font-size: 14px; // Base size for mobile screens (< 768px)
+
+  @include breakpoint($medium) {
+    font-size: 15px; // Applies to screens 768px and wider
+  }
+
+  @include breakpoint($large) {
+    font-size: 16px; // Applies to screens 1024px and wider
+  }
+}
