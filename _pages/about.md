@@ -68,8 +68,6 @@ Academic Qualifications
 
 Selected publications
 ======
-## Selected Representative Publications
-
 1. F. J. Fischer, R. B. Morgan, T. Jackson, J. Chave, D. Coomes, ..., D. Lai, *et al.*, "[A global atlas of 3D woody ecosystem structure](https://doi.org/10.1038/s41559-026-03218-8)," *Nature Ecology & Evolution*, vol. 10, no. 12, pp. 2282–2297, Dec. 2026, doi: 10.1038/s41559-026-03218-8.
 2. Z. K. Lawal, H. Yassin, D. T. C. Lai, and A. Che Idris, "[Modeling the complex spatio-temporal dynamics of ocean wave parameters: A hybrid PINN-LSTM approach for accurate wave forecasting](https://doi.org/10.1016/j.measurement.2025.117383)," *Measurement*, vol. 252, Art. no. 117383, 2025, doi: 10.1016/j.measurement.2025.117383.
 3. P. Hadikhani, D. T. C. Lai, and W.-H. Ong, "[Human Activity Discovery With Automatic Multi-Objective Particle Swarm Optimization Clustering With Gaussian Mutation and Game Theory](https://doi.org/10.1109/TMM.2023.3266603)," *IEEE Trans. Multimedia*, vol. 26, pp. 420–435, 2024, doi: 10.1109/TMM.2023.3266603.
