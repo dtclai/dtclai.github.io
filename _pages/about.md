@@ -13,7 +13,6 @@ School of Digital Science ([SDS](https://sds.ubd.edu.bn/)) <br />
 Universiti Brunei Darussalam
 
 <br>
-<br>
 
 #News
 ======
@@ -38,7 +37,6 @@ Universiti Brunei Darussalam
  </ul>
 
 <br>
-<br>
 
 #<a name="research-interests"></a>Research Interests
 ======
@@ -49,13 +47,11 @@ Universiti Brunei Darussalam
 </ul>
 
 <br>
-<br>
 
 #<a name="research-areas"></a>Applied Research Areas
 ======
  Daphne's research interests focus on data clustering, soft computing and evolutionary computation, with an emphasis on applying machine learning to real-world problems. In health and clinical informatics, she develops predictive models and diagnostic frameworks for cancer registries, chronic kidney disease, medical imaging, and global disease burden studies. In environmental monitoring and climate resilience, she uses remote sensing and other data collection methods to map peatland forests, detect invasive species, and forecast river water quality. Her applied research also extends to energy and geoscience—where she models geochemical rock properties, material optimization, and renewable wave energy—as well as smart mobility and human activity analytics.
 
-<br>
 <br>
 
 #Biography
@@ -70,7 +66,6 @@ Through collaborative global health networks such as the Global Burden of Diseas
 Within UBD and the broader academic community, Daphne previously served two terms as Director of the Institute of Applied Data Analytics (IADA), where she drafted its founding statute, set up its data science lab infrastructure, and transitioned its administration to cloud-based workflows. She has supervised over twenty postgraduate students across computing, chemistry, and public policy, and supports the regional research community through editorial roles, including serving as an editor for the MIWAI 2026 (Multi-disciplinary International Conference on Artificial Intelligence) proceedings and the ASEAN Journal of Science and Technology for Development and continues to contribute to national and international governance as an adviser across various committees.
 
 <br>
-<br>
 
 #Academic Qualifications
 ======
@@ -78,7 +73,6 @@ Within UBD and the broader academic community, Daphne previously served two term
 * MSc in Distributed Systems and Networks, University of Kent Canterbury, 2006
 * BSc in Computer Science, University of Strathclyde, 2004
 
-<br>
 <br>
 
 #Selected publications
@@ -96,7 +90,6 @@ Within UBD and the broader academic community, Daphne previously served two term
 11. M. R. Shalaby, N. Jumat, D. Lai, and O. Malik, "[Integrated TOC prediction and source rock characterization using machine learning, well logs and geochemical analysis](https://doi.org/10.1016/j.petrol.2019.01.055)," *J. Petroleum Science and Engineering*, vol. 176, pp. 369–380, May 2019, doi: 10.1016/j.petrol.2019.01.055.
 12. D. T. C. Lai and J. M. Garibaldi, "[Improving Semi-supervised Fuzzy C-Means Classification of Breast Cancer Data Using Feature Selection](https://doi.org/10.1109/FUZZ-IEEE.2013.6622544)," in *Proc. IEEE Int. Conf. Fuzzy Systems (FUZZ-IEEE)*, Jul. 2013, pp. 1–8, doi: 10.1109/FUZZ-IEEE.2013.6622544.
 
-<br>
 <br>
 
 #Conferences, Invited Talks & Presentations
@@ -119,7 +112,6 @@ Within UBD and the broader academic community, Daphne previously served two term
 * [**International Conference on Engineering and Advanced Materials (ICEAM 2025)**](https://www.linkedin.com/posts/daphneteckchinglai_an-opportunity-for-locally-based-researchers-activity-7252878647810797570-Ih3n): Co-organized through UBD School of Digital Science in collaboration with AUN/SEED-Net to foster regional engineering and applied science research exchange.
 * **IEEE & ACM International Conferences:** Presented technical papers at international venues including the **IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)**, **IEEE EEICAI**, and **ACM International Conferences** on fuzzy c-means feature selection, physics-informed neural networks, and drone-based remote sensing.
 
-<br>
 <br>
 
 #Features and publications in popular media:
