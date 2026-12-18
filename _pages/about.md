@@ -85,11 +85,7 @@ Selected publications
 
 
 Features and publications in popular media:
-
-Features and publications in popular media:
 ======
-## Features & Profiles in Popular Media
-
 ### Books & Regional Science Magazines
 * [***Women of POWERS: 25 Minds that Spark Asia* (Penguin Random House SEA)**](https://www.penguin.sg/book/women-of-powers-minds-that-spark-asia/): Featured in the anthology edited by Paromita Banerjee, Rahul Singh, and Sierin Lim, highlighting her journey in STEM, data clustering, and applying AI to climate resilience in Brunei.
 * [***Asian Scientist Magazine* (Asian Scientist 100)**](https://www.asianscientist.com/scientist/daphne-teck-ching-lai/): Profiled among Asia's top 100 scientific researchers for applying data science and artificial intelligence to peatland forest monitoring, water quality analysis, and renewable energy solutions.
