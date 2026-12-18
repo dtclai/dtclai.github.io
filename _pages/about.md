@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Daphne Teck Ching Lai"
+title: "Daphne Lai"
 author_profile: true
 redirect_from: 
   - /about/
