@@ -81,6 +81,25 @@ Selected publications
 11. M. R. Shalaby, N. Jumat, D. Lai, and O. Malik, "[Integrated TOC prediction and source rock characterization using machine learning, well logs and geochemical analysis](https://doi.org/10.1016/j.petrol.2019.01.055)," *J. Petroleum Science and Engineering*, vol. 176, pp. 369–380, May 2019, doi: 10.1016/j.petrol.2019.01.055.
 12. D. T. C. Lai and J. M. Garibaldi, "[Improving Semi-supervised Fuzzy C-Means Classification of Breast Cancer Data Using Feature Selection](https://doi.org/10.1109/FUZZ-IEEE.2013.6622544)," in *Proc. IEEE Int. Conf. Fuzzy Systems (FUZZ-IEEE)*, Jul. 2013, pp. 1–8, doi: 10.1109/FUZZ-IEEE.2013.6622544.
 
+## Conferences, Invited Talks & Presentations
+======
+
+### International & Regional Science / Policy Forums
+* [**Science Foo Camp 2026** (Singapore, Nov. 2026)](https://digital-science.com): Invited participant and contributor at the prestigious invitation-only interdisciplinary "unconference" organized by Google, O'Reilly Media, and Digital Science, joining 200 global researchers and innovators.
+* [**1st India–ASEAN Strategic Dialogue** (Kuala Lumpur, Oct. 2025)](https://www.instagram.com/p/DP3nDHBEnAo/): Featured panel speaker in Session 3 on *"Regional AI Governance: Scope for ASEAN–India Cooperation,"* organized by the India Foundation and the Institute of Strategic & International Studies (ISIS) Malaysia.
+* [**ASEAN–India Women Scientists Conclave** (Singapore, Apr. 2024)](https://www.linkedin.com/posts/the-asean-secretariat_the-inaugural-asean-india-women-scientists-activity-7195649037704810496-Epml): Represented Brunei Darussalam as a delegate and speaker advancing cross-border scientific collaboration among women researchers in the region ([A*STAR LinkedIn Recap](https://www.linkedin.com/posts/astarsg_diversity-innovation-womeninscience-activity-7189485137867206656--AvI) | [*The ASEAN Magazine* Feature](https://theaseanmagazine.asean.org/article/asean-india-women-scientists-conclave-creating-spaces-for-growth-and-visibility-in-science/)).
+
+### National Seminars, Symposia & Industry Panels (Brunei)
+* [**"Beyond the Hype: What Comes Next for AI?" Seminar** (Anggerek Desa Technology Park, Sep. 2026)](https://www.baiduri.com.bn/about-us/news-media/baiduri-capital-to-host-discussion-on-the-future-of-ai-and-investing): Featured speaker alongside global investment leaders (Franklin Templeton and Premia Partners) at the forum hosted by Baiduri Capital, Brunei4AI, and Brunei Innovation Lab, presenting an overview of the AI ecosystem and cross-industry adoption.
+* * [**Brunei Mid-Year Conference and Exhibition (MYCE) 2025**](https://aiti.gov.bn/news/2025/trust-and-innovation-take-centre-stage-at-the-digital-future-conference-exhibition-dfce-2025/): Invited speaker during the Digital Technology / Digital Future Conference & Exhibition (DFCE) sessions, sharing insights on AI applications, data science, and building trustworthy digital innovation in Brunei.
+* [**Brunei Mid-Year Conference and Exhibition (MYCE) 2022**](https://thebruneian.news/2022/04/06/brunei-myce-returns-with-second-edition-on-1-june/): Invited speaker at the Digital Technology / Climate Change cluster sessions, presenting applied data science and AI research for national sustainability and digital transformation.
+* **UBD School of Digital Science & IADA Government AI Seminar Series:** Organized and presented research showcases on applied AI and data science for Bruneian government ministries and public-sector stakeholders.
+* **AITI Women's Developer Showcase** (Brunei, 2021): Presented collaborative forest inventory mapping using LiDAR data and local industry capacity-building workshops.
+
+### Academic Conference Leadership & Peer-Reviewed Presentations
+* [**Multi-disciplinary International Conference on Artificial Intelligence (MIWAI)**](https://linkedin.com): Serves on the editorial and program leadership (including **MIWAI 2026** proceedings editor) and has presented peer-reviewed research on multivariate time-series clustering.
+* [**International Conference on Engineering and Advanced Materials (ICEAM 2025)**](https://www.linkedin.com/posts/daphneteckchinglai_an-opportunity-for-locally-based-researchers-activity-7252878647810797570-Ih3n): Co-organized through UBD School of Digital Science in collaboration with AUN/SEED-Net to foster regional engineering and applied science research exchange.
+* **IEEE & ACM International Conferences:** Presented technical papers at flagship venues including the **IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)**, **IEEE EEICAI**, and **ACM International Conferences** on fuzzy c-means feature selection, physics-informed neural networks, and drone-based remote sensing.
 
 
 Features and publications in popular media:
