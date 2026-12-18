@@ -44,34 +44,34 @@
 
 /* Force global root font size at the end of main.scss */
 html {
-  font-size: 12px !important;
+  font-size: 11px !important;
 
   @include breakpoint($medium) {
-    font-size: 13px !important;
+    font-size: 12px !important;
   }
 
   @include breakpoint($large) {
-    font-size: 14px !important;
+    font-size: 13px !important;
   }
 
   @include breakpoint($x-large) {
-    font-size: 15px !important;
+    font-size: 14px !important;
   }
 }
 
 /* Custom font sizes for the left sidebar panel */
 .sidebar {
   .author__name {
-    font-size: 16px !important; // Your display name
+    font-size: 15px !important; // Your display name
   }
 
   .author__bio {
-    font-size: 12px !important; // Your short bio/title under the name
+    font-size: 11px !important; // Your short bio/title under the name
   }
 
   .author__urls-wrapper,
   .author__urls li,
   .author__urls a {
-    font-size: 11px !important; // Location, institution, email, and social links
+    font-size: 10px !important; // Location, institution, email, and social links
   }
 }
