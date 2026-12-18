@@ -8,23 +8,11 @@ html {
   /* apply a natural box layout model to all elements */
   box-sizing: border-box;
   background-color: var(--global-bg-color);
-  font-size: 14px;
+  font-size: 12px;
 
   @include breakpoint($medium) {
-    font-size: 15px; // Default is 18px
+    font-size: 13px; // Default is 18px
   }
-
-  @include breakpoint($large) {
-    font-size: 16px; // Default is 20px
-  }
-
-  @include breakpoint($x-large) {
-    font-size: 17px; // Default is 22px
-  }
-
-  -webkit-text-size-adjust: 100%;
-  -ms-text-size-adjust: 100%;
-}
 
 /* Remove margin */
 
