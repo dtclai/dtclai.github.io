@@ -39,7 +39,7 @@ Universiti Brunei Darussalam
 <br>
 
 # <a name="research-interests"></a>Research Interests
-<img src="/images/CS_research_interest.jpg" width="95%">
+<img src="/images/CS_research_interest.jpg" width="100%">
 
 <ul>
 <li>Data Clustering, Unsupervised Learning, Machine Learning, Data Science</li>
