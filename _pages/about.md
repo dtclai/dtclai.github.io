@@ -15,7 +15,7 @@ Universiti Brunei Darussalam
 <br>
 <br>
 
-News
+#News
 ======
 
 <ul>
@@ -40,7 +40,7 @@ News
 <br>
 <br>
 
-<a name="research-interests"></a>Research Interests
+#<a name="research-interests"></a>Research Interests
 ======
 <ul>
 <li>Data Clustering, Unsupervised Learning, Machine Learning, Data Science</li>
@@ -51,14 +51,14 @@ News
 <br>
 <br>
 
-<a name="research-areas"></a>Applied Research Areas
+#<a name="research-areas"></a>Applied Research Areas
 ======
  Daphne's research interests focus on data clustering, soft computing and evolutionary computation, with an emphasis on applying machine learning to real-world problems. In health and clinical informatics, she develops predictive models and diagnostic frameworks for cancer registries, chronic kidney disease, medical imaging, and global disease burden studies. In environmental monitoring and climate resilience, she uses remote sensing and other data collection methods to map peatland forests, detect invasive species, and forecast river water quality. Her applied research also extends to energy and geoscience—where she models geochemical rock properties, material optimization, and renewable wave energy—as well as smart mobility and human activity analytics.
 
 <br>
 <br>
 
-Biography
+#Biography
 ======
 
 Daphne is a Senior Assistant Professor and Data Science Programme Leader at the School of Digital Science, Universiti Brunei Darussalam (UBD). Since beginning her teaching career in 2007, she has focused on making artificial intelligence and data analytics practical and accessible—introducing university-level Data Science and AI courses in Brunei, helping design new academic curricula, and volunteering evening and weekend sessions to teach foundational programming to adult learners.
@@ -72,7 +72,7 @@ Within UBD and the broader academic community, Daphne previously served two term
 <br>
 <br>
 
-Academic Qualifications
+#Academic Qualifications
 ======
 * PhD in Computer Science, University of Nottingham, 2014
 * MSc in Distributed Systems and Networks, University of Kent Canterbury, 2006
@@ -81,7 +81,7 @@ Academic Qualifications
 <br>
 <br>
 
-Selected publications
+#Selected publications
 ======
 1. F. J. Fischer, R. B. Morgan, T. Jackson, J. Chave, D. Coomes, *et al.*, "[A global atlas of 3D woody ecosystem structure](https://doi.org/10.1038/s41559-026-03218-8)," *Nature Ecology & Evolution*, vol. 10, no. 12, pp. 2282–2297, Dec. 2026, doi: 10.1038/s41559-026-03218-8.
 2. A. E. Schumacher, P. Zheng, R. M. Barber, *et al.* (GBD 2023 Demographics Collaborators), "[Global age-sex-specific all-cause mortality and life expectancy estimates for 204 countries and territories and 660 subnational locations, 1950–2023: a demographic analysis for the Global Burden of Disease Study 2023](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)01637-X/fulltext)," *The Lancet*, vol. 406, no. 10513, pp. 1731–1810, Oct. 2025, doi: 10.1016/S0140-6736(25)01637-X.
@@ -99,7 +99,7 @@ Selected publications
 <br>
 <br>
 
-Conferences, Invited Talks & Presentations
+#Conferences, Invited Talks & Presentations
 ======
 
 ### International & Regional Science / Policy Forums
@@ -122,7 +122,7 @@ Conferences, Invited Talks & Presentations
 <br>
 <br>
 
-Features and publications in popular media:
+#Features and publications in popular media:
 ======
 ### Books & Regional Science Magazines
 * [***Women of POWERS: 25 Minds that Spark Asia* (Penguin Random House SEA)**](https://www.penguin.sg/book/women-of-powers-minds-that-spark-asia/): Featured in the anthology edited by Paromita Banerjee, Rahul Singh, and Sierin Lim, highlighting her journey in STEM, data clustering, and applying AI to climate resilience in Brunei.
