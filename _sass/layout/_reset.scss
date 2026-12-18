@@ -13,7 +13,7 @@ html {
   @include breakpoint($medium) {
     font-size: 13px; // Default is 18px
   }
-
+}
 /* Remove margin */
 
 body { margin: 0; }
