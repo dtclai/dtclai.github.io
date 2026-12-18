@@ -39,25 +39,71 @@ News
 <a name="research-interests"></a>Research Interests
 ======
 <ul>
-<li>Data Clustering</li>
-<li>Machine Learning</li>
-<li>Data Science</li>
-<li>Evolutionary Computation</li>
-<li>Unsupervised Learning</li>
+<li>Data Clustering, Unsupervised Learning, Machine Learning, Data Science</li>
+<li>Evolutionary Computation & Computational Intelligence</li>
 <li>Natural Language Processing</li>
 </ul>
+
+<a name="research-areas"></a>Applied Research Areas
+======
+ Daphne's research interests focus on data clustering, soft computing and evolutionary computation, with an emphasis on applying machine learning to real-world problems. In health and clinical informatics, she develops predictive models and diagnostic frameworks for cancer registries, chronic kidney disease, medical imaging, and global disease burden studies. In environmental monitoring and climate resilience, she uses remote sensing and other data collection methods to map peatland forests, detect invasive species, and forecast river water quality. Her applied research also extends to energy and geoscience—where she models geochemical rock properties, material optimization, and renewable wave energy—as well as smart mobility and human activity analytics.
 
 Biography
 ======
 
-Daphne Teck Ching Lai (Member, IEEE)is a Senior Assistant Professor and a Programme Leader for the Data Science programme at the School of Digital Science, Universiti Brunei Darussalam. She has published and reviewed over 100 articles. Her research interests include data mining, computational intelligence, and evolutionary computation. She worked at Hosei University, Japan, in 2018, under the Hosei International Fund Foreign Scholars Fellowship. 
+Daphne is a Senior Assistant Professor and Data Science Programme Leader at the School of Digital Science, Universiti Brunei Darussalam (UBD). Since beginning her teaching career in 2007, she has focused on making artificial intelligence and data analytics practical and accessible—introducing university-level Data Science and AI courses in Brunei, helping design new academic curricula, and volunteering evening and weekend sessions to teach foundational programming to adult learners.
 
-Education
+In her research, Daphne works closely with local practitioners to turn data science into everyday tools for Brunei. Alongside the Forestry Department and ecologists, she helped build drone and LiDAR mapping models to detect fire-prone Acacia mangium trees and support peatland conservation. In healthcare, she has partnered with clinicians at RIPAS Hospital and the Ministry of Health to create predictive models for the Brunei Cancer Registry, classify chronic kidney disease, and evaluate cardiac rehabilitation programs—sharing custom scripts and workflows so medical teams can run their own analyses independently.
+
+Through collaborative global health networks such as the Global Burden of Disease study, she has co-authored research in journals including The Lancet and Nature. Her work has been recognized with the 2024 UL Research Institutes–ASEAN-U.S. Science Prize for Women (Mid-Career Scientist category), inclusion in the Asian Scientist 100 list, a feature in Women of POWERS: 25 Minds that Spark Asia, and an invitation to Science Foo Camp 2026 in Singapore.
+
+Within UBD and the broader academic community, Daphne previously served two terms as Director of the Institute of Applied Data Analytics (IADA), where she drafted its founding statute, set up its data science lab infrastructure, and transitioned its administration to cloud-based workflows. She has supervised over twenty postgraduate students across computing, chemistry, and public policy, and supports the regional research community through editorial roles, including serving as an editor for the MIWAI 2026 (Multi-disciplinary International Conference on Artificial Intelligence) proceedings and the ASEAN Journal of Science and Technology for Development and continues to contribute to national and international governance as a adviser to various tasks and roles.
+
+
+Academic Qualifications
 ======
 * PhD in Computer Science, University of Nottingham, 2014
 * MSc in Distributed Systems and Networks, University of Kent Canterbury, 2006
 * BSc in Computer Science, University of Strathclyde, 2004
 
+Selected publications
+======
+## Selected Representative Publications
+
+1. F. J. Fischer, R. B. Morgan, T. Jackson, J. Chave, D. Coomes, ..., D. Lai, *et al.*, "[A global atlas of 3D woody ecosystem structure](https://doi.org/10.1038/s41559-026-03218-8)," *Nature Ecology & Evolution*, vol. 10, no. 12, pp. 2282–2297, Dec. 2026, doi: 10.1038/s41559-026-03218-8.
+2. Z. K. Lawal, H. Yassin, D. T. C. Lai, and A. Che Idris, "[Modeling the complex spatio-temporal dynamics of ocean wave parameters: A hybrid PINN-LSTM approach for accurate wave forecasting](https://doi.org/10.1016/j.measurement.2025.117383)," *Measurement*, vol. 252, Art. no. 117383, 2025, doi: 10.1016/j.measurement.2025.117383.
+3. P. Hadikhani, D. T. C. Lai, and W.-H. Ong, "[Human Activity Discovery With Automatic Multi-Objective Particle Swarm Optimization Clustering With Gaussian Mutation and Game Theory](https://doi.org/10.1109/TMM.2023.3266603)," *IEEE Trans. Multimedia*, vol. 26, pp. 420–435, 2024, doi: 10.1109/TMM.2023.3266603.
+4. K. Kalinaki, O. A. Malik, D. T. C. Lai, R. S. Sukri, and R. B. H. A. Wahab, "[Spatial-temporal mapping of forest vegetation cover changes along highways in Brunei using deep learning techniques and Sentinel-2 images](https://doi.org/10.1016/j.ecoinf.2023.102193)," *Ecological Informatics*, vol. 77, Art. no. 102193, Nov. 2023, doi: 10.1016/j.ecoinf.2023.102193.
+5. M. Idrissi, A. N. Wahab, D. El-Banna, D. Lai, F. Slik, and T. Asyhari, "[Digital Detection of Acacia Mangium Trees via Remote Sensing for Controlling the Invasive Population of Biodiversity Threats: Case Study in Brunei](https://doi.org/10.1145/3594692.3594697)," in *Proc. ACM Int. Conf.*, Feb. 2023, doi: 10.1145/3594692.3594697.
+6. D. T. C. Lai and O. A. Malik, "[A Cluster Analysis of Population-Based Cancer Registry in Brunei Darussalam: An Exploratory Study](https://doi.org/10.17576/apjitm-2022-1101-05)," *Asia-Pacific J. Information Technology and Multimedia*, vol. 11, no. 1, pp. 58–73, Jun. 2022, doi: 10.17576/apjitm-2022-1101-05.
+7. M. S. Omar, E. Ifandi, R. S. Sukri, S. Kalaitzidis, K. Christanis, D. T. C. Lai, *et al.*, "[Peatlands in Southeast Asia: A comprehensive geological review](https://doi.org/10.1016/j.earscirev.2022.104149)," *Earth-Science Reviews*, vol. 232, Art. no. 104149, Sep. 2022, doi: 10.1016/j.earscirev.2022.104149.
+8. S. H. Gödeke, O. A. Malik, D. T. C. Lai, A. Bretzler, M. Schirmer, and N. H. Mansor, "[Water quality investigation in Brunei Darussalam: investigation of the influence of climate change](https://doi.org/10.1007/s12665-020-09157-2)," *Environmental Earth Sciences*, vol. 79, no. 18, Art. no. 419, Sep. 2020, doi: 10.1007/s12665-020-09157-2.
+9. D. T. C. Lai, M. Miyakawa, and Y. Sato, "[Semi-supervised data clustering using particle swarm optimisation](https://doi.org/10.1007/s00500-019-04114-z)," *Soft Computing*, vol. 24, no. 5, pp. 3499–3510, Mar. 2020, doi: 10.1007/s00500-019-04114-z.
+10. M. R. Shalaby, N. Jumat, D. Lai, and O. Malik, "[Integrated TOC prediction and source rock characterization using machine learning, well logs and geochemical analysis](https://doi.org/10.1016/j.petrol.2019.01.055)," *J. Petroleum Science and Engineering*, vol. 176, pp. 369–380, May 2019, doi: 10.1016/j.petrol.2019.01.055.
+11. D. T. C. Lai and J. M. Garibaldi, "[Improving Semi-supervised Fuzzy C-Means Classification of Breast Cancer Data Using Feature Selection](https://doi.org/10.1109/FUZZ-IEEE.2013.6622544)," in *Proc. IEEE Int. Conf. Fuzzy Systems (FUZZ-IEEE)*, Jul. 2013, pp. 1–8, doi: 10.1109/FUZZ-IEEE.2013.6622544.
+
+
+
+Features and publications in popular media:
+
+Features and publications in popular media:
+======
+## Features & Profiles in Popular Media
+
+### Books & Regional Science Magazines
+* [***Women of POWERS: 25 Minds that Spark Asia* (Penguin Random House SEA)**](https://www.penguin.sg/book/women-of-powers-minds-that-spark-asia/): Featured in the anthology edited by Paromita Banerjee, Rahul Singh, and Sierin Lim, highlighting her journey in STEM, data clustering, and applying AI to climate resilience in Brunei.
+* [***Asian Scientist Magazine* (Asian Scientist 100)**](https://www.asianscientist.com/scientist/daphne-teck-ching-lai/): Profiled among Asia's top 100 scientific researchers for applying data science and artificial intelligence to peatland forest monitoring, water quality analysis, and renewable energy solutions.
+
+### National Newspapers & Official Releases (Brunei & ASEAN)
+* [***Borneo Bulletin* — "Spotlight falls on future of AI, investing"**](https://borneobulletin.com.bn/spotlight-falls-on-future-of-ai-investing/): Featured in coverage of the September 2026 seminar *"Beyond the Hype: What Comes Next for AI?"* alongside global investment leaders, examining AI adoption across industries.
+* [***Media Permata* — "Brunei menang Anugerah Saintis Pertengahan Kerjaya"**](https://mediapermata.com.bn/brunei-menang-anugerah-saintis-pertengahan-kerjaya/): Profiled in Malay-language national press following her selection as Brunei's first recipient of the UL Research Institutes–ASEAN-U.S. Science Prize for Women.
+* [**Ministry of Transport and Infocommunications (MTIC) Press Release**](https://www.mtic.gov.bn/news-item/brunei-menang-kategori-mid-career-scientist-dalam-anugerah-the-underwriters-laboratories-asean-u-s-science-prize-for-women-2024/): Highlighted in official national announcements detailing her AI applications for Southeast Asian peatland conservation, water quality, and green energy.
+* [**Universiti Brunei Darussalam (UBD) News Feature**](https://ubd.edu.bn/2024/10/dr-daphne-lai-wins-ul-research-institutes-asean-u-s-science-prize-for-women-2024/): University profile covering her historic win as Brunei's first laureate in the Mid-Career Scientist category and her collaborative climate resilience projects.
+* [**ASEAN Secretariat Official Announcement**](https://asean.org/celebrating-a-decade-of-innovation-announcing-winners-of-the-2024-ul-research-institutes-asean-u-s-science-prize-for-women/): Regional announcement celebrating the 10th anniversary of the ASEAN-U.S. Science Prize for Women and her contributions to climate adaptation.
+
+### Video Features & Researcher Spotlights
+* [**ASEAN-U.S. Science Prize for Women Video Showcase — *"Choices for Families"***](https://www.youtube.com/watch?v=2K9zOyjB7B0): Short documentary profile discussing her path from breast cancer biomarker clustering to remote sensing, forest LiDAR inventories, and balancing academic research with motherhood.
+* [**HOSEI University Global Education Center Researcher Spotlight**](https://www.global.hosei.ac.jp/en/researchers/messages/daphne-teck-ching-lai/): Interview in the international researcher series discussing her ongoing cross-border collaborations in evolutionary computing, human activity recognition, and drone-based *Acacia* tree classification.
 
 
 <!-- This is the front page of a website that is powered by the [academicpages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the respository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this repository](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! An older version of this template powers my own personal website at [stuartgeiger.com](http://stuartgeiger.com), which uses [this Github repository](https://github.com/staeiou/staeiou.github.io). -->
