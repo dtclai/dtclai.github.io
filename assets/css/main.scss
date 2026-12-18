@@ -44,17 +44,17 @@
 
 /* Force global root font size at the end of main.scss */
 html {
-  font-size: 13px !important;
+  font-size: 12px !important;
 
   @include breakpoint($medium) {
-    font-size: 14px !important;
+    font-size: 13px !important;
   }
 
   @include breakpoint($large) {
-    font-size: 15px !important;
+    font-size: 14px !important;
   }
 
   @include breakpoint($x-large) {
-    font-size: 16px !important;
+    font-size: 15px !important;
   }
 }
